@@ -2,9 +2,9 @@ name: Continuous Integration - Main
 
 on:
   pull_request:
-    branches: [ main ]
+    branches: [ main, "ci/**" ]
   push:
-    branches: [ main ]
+    branches: [ main, "ci/**" ]
 
 permissions:
   contents: read
